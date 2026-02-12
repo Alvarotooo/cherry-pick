@@ -3,29 +3,18 @@ package ejercicio1;
 import java.util.ArrayList;
 
 public class equipo {
+    private String nombre;
+    private ArrayList<jugador> jugadores;
 
-	// Atributos privados
-	private String nombre;
-	private ArrayList<jugador> jugadores;
+    public equipo(String nombre) {
+        this.nombre = nombre;
+        this.jugadores = new ArrayList<>();
+    }
 
-	// Constructor del equipo que inicializa la lista y define el nombre
-	public equipo(String nombre) {
-		this.nombre = nombre;
-		jugadores = new ArrayList<jugador>();
-	}
+    public void agregarJugador(String nick, String rango) {
+        this.jugadores.add(new jugador(nick, rango));
+    }
 
-	// Este metodo agrega los jugadores a la lista insertando el nickname y el rango
-	public void agregarjugadores(String nickname, String rango) {
-		jugadores.add(new jugador(nickname, rango));
-	}
-
-	// Metodo para imprimir el nombre y los jugadores del equipo
-	public void mostrarequipo() {
-		System.out.println("El nombre del equipo es: " + nombre + " y los jugadores son: ");
-
-		for (jugador jugador : jugadores) {
-			System.out.println(jugador);
-		}
-	}
-
+    public String getNombre() { return nombre; }
+    public ArrayList<jugador> getJugadores() { return jugadores; }
 }
