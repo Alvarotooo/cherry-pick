@@ -19,10 +19,13 @@ public class equipo {
 		jugadores.add(new jugador(nickname, rango));
 	}
 
-	// ToString para imprimirlo en el main
-	@Override
-	public String toString() {
-		return "El nombre del equipo es " + nombre + " y los jugadores son " + jugadores;
+	// Metodo para imprimir el nombre y los jugadores del equipo
+	public void mostrarequipo() {
+		System.out.println("El nombre del equipo es: " + nombre + " y los jugadores son: ");
+
+		for (jugador jugador : jugadores) {
+			System.out.println(jugador);
+		}
 	}
 
 }

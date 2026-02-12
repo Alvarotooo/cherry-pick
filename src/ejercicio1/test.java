@@ -16,7 +16,7 @@ public class test {
 		e1.agregarjugadores("AlvaroGamer", "Plata V");
 
 		// Lo imprimo
-		System.out.println("El nombre del equipo es: " + e1.toString());
+		e1.mostrarequipo();
 
 	}
 
